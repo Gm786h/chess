@@ -4,7 +4,7 @@
 
 **A complete, dependency-free chess game for the browser — with a built-in computer opponent.**
 
-![Tests](https://github.com/OWNER/REPO/actions/workflows/test.yml/badge.svg)
+![Tests](https://github.com/Gm786h/chess/actions/workflows/test.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 
@@ -29,8 +29,8 @@
 No build step is needed. Either open `index.html` directly in a browser, or serve it locally:
 
 ```bash
-git clone https://github.com/OWNER/REPO.git
-cd REPO
+git clone https://github.com/Gm786h/chess.git
+cd chess
 npm start        # serves on http://localhost:8080
 ```
 
