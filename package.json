@@ -1,0 +1,11 @@
+{
+  "name": "chess",
+  "version": "1.0.0",
+  "description": "A complete, dependency-free chess game for the browser with a built-in computer opponent.",
+  "scripts": {
+    "test": "node test/engine.test.js",
+    "start": "npx --yes http-server . -p 8080 -c-1"
+  },
+  "keywords": ["chess", "game", "javascript", "minimax", "alpha-beta"],
+  "license": "MIT"
+}

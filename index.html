@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main class="app">
+    <header><h1>♞ Chess</h1><p id="status" role="status" aria-live="polite"></p></header>
+
+    <section class="board-wrap">
+      <div class="player top"><span id="name-top"></span><span class="captured" id="cap-top"></span></div>
+      <div id="board" class="board" role="grid" aria-label="Chess board"></div>
+      <div class="player bottom"><span id="name-bottom"></span><span class="captured" id="cap-bottom"></span></div>
+    </section>
+
+    <aside class="panel">
+      <div class="controls">
+        <label>Mode
+          <select id="mode">
+            <option value="ai">vs Computer</option>
+            <option value="local">Two players</option>
+          </select>
+        </label>
+        <label id="side-label">Play as
+          <select id="side"><option value="w">White</option><option value="b">Black</option></select>
+        </label>
+        <label id="level-label">Level
+          <select id="level">
+            <option value="1">Beginner</option>
+            <option value="2" selected>Intermediate</option>
+            <option value="3">Advanced</option>
+          </select>
+        </label>
+      </div>
+      <div class="buttons">
+        <button id="new">New game</button>
+        <button id="undo">Undo</button>
+        <button id="flip">Flip board</button>
+      </div>
+      <h2>Moves</h2>
+      <ol id="moves" class="moves"></ol>
+    </aside>
+  </main>
+
+  <div id="promo" class="promo" hidden>
+    <div class="promo-box" role="dialog" aria-label="Choose promotion piece"></div>
+  </div>
+
+  <script src="src/engine.js"></script>
+  <script src="src/ai.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
